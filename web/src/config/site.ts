@@ -12,5 +12,5 @@ export const HERO_IMAGE_PATH = "/images/hero-taiwa.webp";
 export const HERO_IS_AI_GENERATED = true;
 export const HERO_IMAGE_ALT =
   "七ツ森と吉田川、田園と丘陵を望む大和町らしい風景のイラスト";
-export const LAST_UPDATED = "2026-12-21";
-export const NEXT_UPDATE = "2026-12-28";
+export const LAST_UPDATED = "2026-12-28";
+export const NEXT_UPDATE = "2027-01-04";
